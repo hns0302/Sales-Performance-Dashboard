@@ -1,0 +1,5 @@
+OrderID,CustomerID,OrderDate,Region,ProductCategory,Quantity,UnitPrice,Sales
+1,C001,2025-01-10,North,Electronics,2,500,1000
+2,C002,2025-01-12,South,Clothing,3,200,600
+3,C003,2025-02-05,North,Electronics,1,700,700
+4,C004,2025-02-07,West,Home,5,150,750

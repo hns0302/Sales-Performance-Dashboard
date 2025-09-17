@@ -1,0 +1,1 @@
+SELECT Region, SUM(Sales) AS TotalSales FROM sales GROUP BY Region;
